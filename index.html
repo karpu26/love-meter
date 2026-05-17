@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Love Meter 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="love-meter">
+            <h1>💕 Love Meter 💕</h1>
+            <p class="subtitle">Check your love compatibility!</p>
+            
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="name1" 
+                    placeholder="Enter first name"
+                    class="input-field"
+                >
+                <span class="plus-sign">+</span>
+                <input 
+                    type="text" 
+                    id="name2" 
+                    placeholder="Enter second name"
+                    class="input-field"
+                >
+            </div>
+            
+            <button class="check-btn" onclick="checkLove()">Check Love Match 💘</button>
+            
+            <div id="result" class="result hidden">
+                <div class="names-result">
+                    <span id="resultName1"></span>
+                    <span class="heart">💕</span>
+                    <span id="resultName2"></span>
+                </div>
+                
+                <div class="percentage-container">
+                    <div class="percentage-text">
+                        <span id="percentage">0</span>%
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+                
+                <p class="message" id="message"></p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
